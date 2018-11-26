@@ -30,3 +30,21 @@ optional arguments:
   --troubleshoot        Pause before exiting for troubleshooting
   --append APPEND       Specify external filter files (Wildcard supported)
 ```
+
+Common arguments:
+
+`-f FILTER, --filter FILTER  Specify alternate Procmon Filter PMC`
+
+Noriben's major feature is to filter out noise. While the script has many filters contained within, it is preferable for many to use a pre-filter for ProcMon. This is a ProcMon-specific filter file that reduces the amount of output. This makes databases much smaller in size and can cut analysis time greatly.
+
+Noriben is provided with a default ProcmonConfiguration.PMC filter file that handles many common filters. It can be used as a template to create a filter unique to your environment.
+
+`--cmd CMD             Command line to execute (in quotes)`
+
+By default, Noriben will simply execute and track any activity on the system. It requires the user to manually execute a program, or perform steps, during its execution. However, the `--cmd` option can be used to provide a particular executable to run. For example, if there's a file named malware.exe, a commandline could be:
+
+`Noriben.py --cmd "malware.exe"`
+
+`-t TIMEOUT, --timeout TIMEOUT  Number of seconds to collect activity`
+
+By default, Noriben does not use a timeout period. It will simply run until stopped by the user.

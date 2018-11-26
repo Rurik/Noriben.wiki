@@ -17,3 +17,8 @@ Even more interesting, Noriben has been used by pentesters to determine what sys
 ### Perfect for Malware Analysis on the Road
 
 It's commonly a scenario where an analyst may have a proper sandbox environment in a home lab but on the road has only a laptop. In working with various Sales Engineers and Support individuals from security companies, there were many times where they needed an immediate malware answer out of their hotel room. Noriben was designed to be used with little effort, little setup, and little maintenance. Even if you don't have a dedicated malware VM, any Windows VM will do! Even <a snapshot copy of> your corporate environment!
+
+
+## Why is it called Noriben?
+
+Noriben (海苔弁) is a very simple Japanese lunch box: Nori (seaweed) plus Bento (lunchbox). Noriben are plentiful in shops, provide basic nourishment, and are a staple meal for a struggling family. It felt only appropriate to analogize it to Noriben: a very simple sand box that provides basic indicators, can directly feed your security solutions, and fits easily within the budget of any organization.
